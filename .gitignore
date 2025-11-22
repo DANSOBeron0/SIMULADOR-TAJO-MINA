@@ -1,0 +1,16 @@
+/.venv/
+*.exe
+*.zip
+*.mp4
+*.webm
+*.gif
+frame_*.png
+before.png
+after.png
+before_thumb.png
+after_thumb.png
+marcona_sim.exe
+__pycache__/
+.vscode/
+*.pyc
+.DS_Store
