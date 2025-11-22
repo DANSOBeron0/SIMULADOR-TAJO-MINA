@@ -75,4 +75,5 @@ Licencia
 
 Contacto
 - Si quieres que prepare un release, reduzca los assets o haga CI (GitHub Actions) para generar automáticamente los artefactos, dímelo y lo configuro.
-# SIMULADOR-TAJO-MINA
+
+# soberondaniel0@gmail.com
